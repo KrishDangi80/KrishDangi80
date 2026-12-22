@@ -1,6 +1,6 @@
 # Krish Dangi
 
-I’m looking for a **junior AI engineering role** on an international remote team. My projects explore how AI agents handle tool failures and when software should ask a person to review a decision.
+I build and evaluate AI-powered systems with a focus on agent reliability, fault injection, LLM evaluation and human-in-the-loop workflows. Currently seeking junior AI engineering opportunities.
 
 ## [AgentChaos](https://github.com/KrishDangi80/agentchaos)
 
